@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/kertsada-cyber-crime/mom-learned-to-text-teddy/rank.svg)](https://make.fun/c/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 [![reward](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/kertsada-cyber-crime/mom-learned-to-text-teddy/reward.svg)](https://make.fun/c/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 
-Entry for the [Mom Just Learned to Text: The One-Liner](https://make.fun/c/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8) bounty on [make.fun](https://make.fun).
+Entry for the [Mom Just Learned to Text: The One-Liner](https://make.fun/c/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8) bounty on [make.fun](https://make.fun). Bounty page: https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8
 
 ## The line
 
