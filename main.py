@@ -11,6 +11,8 @@ exactly the message itself.
 
 import os
 
+MAX_CHARS = 120
+
 LINE = (
     "HI SWEETIE ITS MOM I JUST LEARNED TO TEXT AND I ACCIDENTALLY "
     "TOLD THE WHOLE FAMILY YOU STILL SLEEP WITH TEDDY LOVE MOM"
@@ -18,10 +20,14 @@ LINE = (
 
 
 def main() -> None:
-    if not 1 <= len(LINE) <= 120:
-        raise ValueError(f"line must be 1-120 characters, got {len(LINE)}")
+    if not 1 <= len(LINE) <= MAX_CHARS:
+        raise ValueError(
+            f"line must be 1-{MAX_CHARS} characters, got {len(LINE)}"
+        )
     if "\n" in LINE or "\r" in LINE:
         raise ValueError("line must be a single line")
+    if any(ord(c) < 32 for c in LINE):
+        raise ValueError("line must not contain control characters")
     if not LINE.strip():
         raise ValueError("line must not be only whitespace")
 
